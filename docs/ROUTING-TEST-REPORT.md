@@ -27,6 +27,14 @@ Official Antigravity documentation:
 - Connected COS tool catalog exposed 237 tools at bootstrap and was indexed in the registry.
 - An isolated COS worker probe was requested; its outcome is not included until it reports.
 
+## COS Skill catalog limit
+
+- COS displayed `The skills library supports at most 128 skills` and loaded none while 139 valid Skill folders were present in its global Skill root.
+- Archived 11 low-priority, duplicate, placeholder, or stack-specific entries outside the COS discovery root. Their contents and symlink targets are preserved under `~/.local/share/chat-on-steroids/skills-overflow-2026-11-20/`.
+- The COS root now contains exactly 128 valid `SKILL.md` entries; all remaining symlinks resolve.
+- Refreshed ACM: COS=128 Skills, Codex=168, Antigravity=72; COS tool catalog=237 entries.
+- COS must reload its Skill catalog (or restart) before the UI result can be confirmed.
+
 ## Conclusion
 
 Antigravity's global routing instruction is now confirmed visible, but automatic loading and actual execution of the router Skill still need an interactive/permission-enabled run to prove end-to-end execution. Codex requires its runtime to be available for a live test. COS requires the worker probe result and, ideally, a fresh in-app turn after the Skill catalog reloads.

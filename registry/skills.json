@@ -1,22 +1,7 @@
 {
-  "generated_at": "2026-11-20T08:29:28.347079+00:00",
-  "unique_skill_count": 194,
+  "generated_at": "2026-11-20T09:39:13.395284+00:00",
+  "unique_skill_count": 192,
   "skills": [
-    {
-      "name": "3dicon",
-      "description": "Turn a prompt or a still image into a looping animated icon with real transparency — GPT Image / Nano Banana for the art, Seedance via OpenRouter for the motion, exact-unpremultiply matting for the alpha, animated WebP out. Use when asked to animate an app icon, make a 3D icon loop, produce a transparent animated asset, or add motion to flat icon art.",
-      "agents": [
-        "cos"
-      ],
-      "locations": [
-        {
-          "path": "/home/amirsteinbeck/.config/chat-on-steroids/skills/3dicon",
-          "root": "/home/amirsteinbeck/.config/chat-on-steroids/skills",
-          "is_symlink": false,
-          "target": "/home/amirsteinbeck/.config/chat-on-steroids/skills/3dicon"
-        }
-      ]
-    },
     {
       "name": "Accessibility review",
       "description": "Check a web page or app screen for accessibility problems: keyboard use, labels, contrast, structure and screen readers.",
@@ -253,19 +238,12 @@
       "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web animation use `animate`.",
       "agents": [
         "codex",
-        "cos",
         "antigravity"
       ],
       "locations": [
         {
           "path": "/home/amirsteinbeck/.agents/skills/animate-expo",
           "root": "/home/amirsteinbeck/.agents/skills",
-          "is_symlink": true,
-          "target": "/home/amirsteinbeck/.emilkowalski-skills/skills/animate-expo"
-        },
-        {
-          "path": "/home/amirsteinbeck/.config/chat-on-steroids/skills/animate-expo",
-          "root": "/home/amirsteinbeck/.config/chat-on-steroids/skills",
           "is_symlink": true,
           "target": "/home/amirsteinbeck/.emilkowalski-skills/skills/animate-expo"
         },
@@ -311,19 +289,12 @@
       "description": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover opens\" → Pop in; \"the iOS rubber-band scroll\" → Rubber-banding). Use when the user asks \"what's it called when…\", or describes a motion effect without knowing its name and wants the right word to prompt an AI or designer with. For naming an effect, not designing or building one.",
       "agents": [
         "codex",
-        "cos",
         "antigravity"
       ],
       "locations": [
         {
           "path": "/home/amirsteinbeck/.agents/skills/animation-vocabulary",
           "root": "/home/amirsteinbeck/.agents/skills",
-          "is_symlink": true,
-          "target": "/home/amirsteinbeck/.emilkowalski-skills/skills/animation-vocabulary"
-        },
-        {
-          "path": "/home/amirsteinbeck/.config/chat-on-steroids/skills/animation-vocabulary",
-          "root": "/home/amirsteinbeck/.config/chat-on-steroids/skills",
           "is_symlink": true,
           "target": "/home/amirsteinbeck/.emilkowalski-skills/skills/animation-vocabulary"
         },
@@ -355,19 +326,12 @@
       "description": "Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum and interruptible transitions, translucent materials and depth, typography (optical sizing, tracking, leading), reduced-motion, or the design foundations (feedback, spatial consistency, restraint) behind Apple-style interfaces.",
       "agents": [
         "codex",
-        "cos",
         "antigravity"
       ],
       "locations": [
         {
           "path": "/home/amirsteinbeck/.agents/skills/apple-design",
           "root": "/home/amirsteinbeck/.agents/skills",
-          "is_symlink": true,
-          "target": "/home/amirsteinbeck/.emilkowalski-skills/skills/apple-design"
-        },
-        {
-          "path": "/home/amirsteinbeck/.config/chat-on-steroids/skills/apple-design",
-          "root": "/home/amirsteinbeck/.config/chat-on-steroids/skills",
           "is_symlink": true,
           "target": "/home/amirsteinbeck/.emilkowalski-skills/skills/apple-design"
         },
@@ -443,19 +407,12 @@
       "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
       "agents": [
         "codex",
-        "cos",
         "antigravity"
       ],
       "locations": [
         {
           "path": "/home/amirsteinbeck/.agents/skills/ask-emil",
           "root": "/home/amirsteinbeck/.agents/skills",
-          "is_symlink": true,
-          "target": "/home/amirsteinbeck/.emilkowalski-skills/skills/ask-emil"
-        },
-        {
-          "path": "/home/amirsteinbeck/.config/chat-on-steroids/skills/ask-emil",
-          "root": "/home/amirsteinbeck/.config/chat-on-steroids/skills",
           "is_symlink": true,
           "target": "/home/amirsteinbeck/.emilkowalski-skills/skills/ask-emil"
         },
@@ -894,7 +851,7 @@
     },
     {
       "name": "capability-router",
-      "description": "Discover and select already-installed Skills and MCP/plugin tools before executing a task. Use for every non-trivial task that may benefit from specialized workflows, local tools, integrations, research, media, design, software development, automation, or document processing. Do not install anything; discover existing capabilities first.",
+      "description": "Mandatory first step for any non-trivial task before planning or execution. Route requests to the correct installed specialist Skill and MCP/plugin tools. Use whenever the task involves research, coding, debugging, files, browser, media, design, automation, documents, APIs, or external services. Discover existing capabilities first; never install tools as part of routing.",
       "agents": [
         "codex",
         "cos",
@@ -1209,19 +1166,12 @@
       "description": "Makes a painted or illustrated character turn its head to follow the visitor's cursor, looking like one continuous painting that moves, without a 3D model or face tracking. Generates head-pose keyframes with an image-editing model and head-turn clips with an image-to-video model, then builds a pose grid on one fixed body (selected by measured head position, aligned, masked, with optical-flow in-betweens) and plays it with a spring-driven canvas player that also blinks. Use when someone wants a hero character, mascot or portrait whose eyes or face follow the mouse, a \"look at the cursor\" effect, or an illustration that reacts to the visitor.",
       "agents": [
         "codex",
-        "cos",
         "antigravity"
       ],
       "locations": [
         {
           "path": "/home/amirsteinbeck/.agents/skills/cursor-rig",
           "root": "/home/amirsteinbeck/.agents/skills",
-          "is_symlink": true,
-          "target": "/home/amirsteinbeck/.open-3d-skills/skills/cursor-rig"
-        },
-        {
-          "path": "/home/amirsteinbeck/.config/chat-on-steroids/skills/cursor-rig",
-          "root": "/home/amirsteinbeck/.config/chat-on-steroids/skills",
           "is_symlink": true,
           "target": "/home/amirsteinbeck/.open-3d-skills/skills/cursor-rig"
         },
@@ -1757,19 +1707,12 @@
       "description": "Builds interactive 3D explainers of how a machine or product works, in three.js, with a staged exploded view driven by a slider or scroll, x-ray shells, a section cut through the casing, labels pinned to parts with leader lines that never cover the model, and hover or click to pick parts. Works on code-built models and loaded GLB files. Use for \"show how it works\", teardown or cutaway pages, product anatomy, engine, motor, gearbox, camera, phone or vehicle internals, technical education pages, or turning a 2D cutaway drawing into an interactive 3D one.",
       "agents": [
         "codex",
-        "cos",
         "antigravity"
       ],
       "locations": [
         {
           "path": "/home/amirsteinbeck/.agents/skills/exploded-view",
           "root": "/home/amirsteinbeck/.agents/skills",
-          "is_symlink": true,
-          "target": "/home/amirsteinbeck/.open-3d-skills/skills/exploded-view"
-        },
-        {
-          "path": "/home/amirsteinbeck/.config/chat-on-steroids/skills/exploded-view",
-          "root": "/home/amirsteinbeck/.config/chat-on-steroids/skills",
           "is_symlink": true,
           "target": "/home/amirsteinbeck/.open-3d-skills/skills/exploded-view"
         },
@@ -2368,19 +2311,12 @@
       "description": "|",
       "agents": [
         "codex",
-        "cos",
         "antigravity"
       ],
       "locations": [
         {
           "path": "/home/amirsteinbeck/.agents/skills/imozuru",
           "root": "/home/amirsteinbeck/.agents/skills",
-          "is_symlink": true,
-          "target": "/home/amirsteinbeck/.imozuru/skills/imozuru"
-        },
-        {
-          "path": "/home/amirsteinbeck/.config/chat-on-steroids/skills/imozuru",
-          "root": "/home/amirsteinbeck/.config/chat-on-steroids/skills",
           "is_symlink": true,
           "target": "/home/amirsteinbeck/.imozuru/skills/imozuru"
         },
@@ -2485,12 +2421,6 @@
           "root": "/home/amirsteinbeck/.config/chat-on-steroids/skills",
           "is_symlink": true,
           "target": "/home/amirsteinbeck/.last30days-skill/skills/last30days"
-        },
-        {
-          "path": "/home/amirsteinbeck/.config/chat-on-steroids/skills/last30days.backup-3.26.0-20261120",
-          "root": "/home/amirsteinbeck/.config/chat-on-steroids/skills",
-          "is_symlink": false,
-          "target": "/home/amirsteinbeck/.config/chat-on-steroids/skills/last30days.backup-3.26.0-20261120"
         },
         {
           "path": "/home/amirsteinbeck/.gemini/antigravity/skills/last30days",
@@ -4093,21 +4023,6 @@
       ]
     },
     {
-      "name": "test-skill",
-      "description": "Test skill.",
-      "agents": [
-        "cos"
-      ],
-      "locations": [
-        {
-          "path": "/home/amirsteinbeck/.config/chat-on-steroids/skills/test-skill",
-          "root": "/home/amirsteinbeck/.config/chat-on-steroids/skills",
-          "is_symlink": false,
-          "target": "/home/amirsteinbeck/.config/chat-on-steroids/skills/test-skill"
-        }
-      ]
-    },
-    {
       "name": "threejs-scene",
       "description": "Builds real-time 3D websites in three.js from code alone, with no model files. Covers buildings and landmarks, vehicles, machines, landscapes and product studies made of procedural geometry (profile sweeps, lathes, instancing), canvas textures, shader patches, a physically based sky and sun, soft shadows, ambient occlusion and bloom, light presets, camera vantages and flights, quality tiers, and a starter that runs at 60 fps. Use when someone asks for a 3D website, a three.js scene, a WebGL hero, an interactive 3D model of a real place or object, a \"3D version\" of something, or when an existing three.js page looks flat, plasticky, aliased, washed out or slow.",
       "agents": [
@@ -4290,19 +4205,12 @@
       "description": "How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-actor-by-default, actors, task groups), protocols and generics (some vs any), API design, performance and ARC, Swift Testing, macros, and the modern language features agents don't know about yet. Use when writing, reviewing, or migrating Swift, or when a concurrency error, a hang, a data race, a retain cycle, or a performance problem needs fixing.",
       "agents": [
         "codex",
-        "cos",
         "antigravity"
       ],
       "locations": [
         {
           "path": "/home/amirsteinbeck/.agents/skills/write-swift",
           "root": "/home/amirsteinbeck/.agents/skills",
-          "is_symlink": true,
-          "target": "/home/amirsteinbeck/.emilkowalski-skills/skills/write-swift"
-        },
-        {
-          "path": "/home/amirsteinbeck/.config/chat-on-steroids/skills/write-swift",
-          "root": "/home/amirsteinbeck/.config/chat-on-steroids/skills",
           "is_symlink": true,
           "target": "/home/amirsteinbeck/.emilkowalski-skills/skills/write-swift"
         },
