@@ -1,6 +1,6 @@
 ---
 name: capability-router
-description: Discover and select already-installed Skills and MCP/plugin tools before executing a task. Use for every non-trivial task that may benefit from specialized workflows, local tools, integrations, research, media, design, software development, automation, or document processing. Do not install anything; discover existing capabilities first.
+description: Mandatory first step for any non-trivial task before planning or execution. Route requests to the correct installed specialist Skill and MCP/plugin tools. Use whenever the task involves research, coding, debugging, files, browser, media, design, automation, documents, APIs, or external services. Discover existing capabilities first; never install tools as part of routing.
 ---
 
 # Capability Router
