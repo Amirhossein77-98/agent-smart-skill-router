@@ -1,0 +1,1280 @@
+{
+  "generated_at": "2026-11-20T08:29:02.369366+00:00",
+  "servers": {
+    "codex": [
+      {
+        "name": "node_repl",
+        "transport": "stdio",
+        "command": "/usr/lib/chatgpt/resources/cua_node/bin/node_repl",
+        "enabled": true,
+        "source": "/home/amirsteinbeck/.codex/config.toml"
+      },
+      {
+        "name": "planlinegroup_elementor",
+        "transport": "http",
+        "command": null,
+        "enabled": true,
+        "source": "/home/amirsteinbeck/.codex/config.toml"
+      },
+      {
+        "name": "agent-desktop",
+        "transport": "stdio",
+        "command": "/home/amirsteinbeck/.local/bin/agent-desktop",
+        "enabled": true,
+        "source": "/home/amirsteinbeck/.codex/config.toml"
+      },
+      {
+        "name": "iran_jobs",
+        "transport": "stdio",
+        "command": "/home/amirsteinbeck/.local/bin/uvx",
+        "enabled": true,
+        "source": "/home/amirsteinbeck/.codex/config.toml"
+      },
+      {
+        "name": "zoomit",
+        "transport": "stdio",
+        "command": "/home/amirsteinbeck/.local/bin/uvx",
+        "enabled": true,
+        "source": "/home/amirsteinbeck/.codex/config.toml"
+      },
+      {
+        "name": "mobile_ir",
+        "transport": "stdio",
+        "command": "/home/amirsteinbeck/.local/bin/uvx",
+        "enabled": true,
+        "source": "/home/amirsteinbeck/.codex/config.toml"
+      },
+      {
+        "name": "emalls",
+        "transport": "stdio",
+        "command": "/home/amirsteinbeck/.local/bin/uvx",
+        "enabled": true,
+        "source": "/home/amirsteinbeck/.codex/config.toml"
+      },
+      {
+        "name": "sheypoor",
+        "transport": "stdio",
+        "command": "/home/amirsteinbeck/.local/bin/uvx",
+        "enabled": true,
+        "source": "/home/amirsteinbeck/.codex/config.toml"
+      },
+      {
+        "name": "darukade",
+        "transport": "stdio",
+        "command": "/home/amirsteinbeck/.local/bin/uvx",
+        "enabled": true,
+        "source": "/home/amirsteinbeck/.codex/config.toml"
+      },
+      {
+        "name": "telegram",
+        "transport": "stdio",
+        "command": "/home/amirsteinbeck/.local/share/telegram-mcp/.venv/bin/telegram-mcp",
+        "enabled": true,
+        "source": "/home/amirsteinbeck/.codex/config.toml"
+      },
+      {
+        "name": "context-mode",
+        "transport": "stdio",
+        "command": "/home/amirsteinbeck/.nvm/versions/node/v24.21.0/bin/node",
+        "enabled": true,
+        "source": "/home/amirsteinbeck/.codex/config.toml"
+      }
+    ],
+    "antigravity": [
+      {
+        "name": "context-mode",
+        "transport": "stdio",
+        "command": "/home/amirsteinbeck/.nvm/versions/node/v24.21.0/bin/node",
+        "enabled": true,
+        "source": "/home/amirsteinbeck/.gemini/antigravity/mcp_config.json"
+      }
+    ],
+    "cos": [
+      {
+        "name": "create_entities",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "create_relations",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "add_observations",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "delete_entities",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "delete_observations",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "delete_relations",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "read_graph",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "search_nodes",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "open_nodes",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "fetch",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "check_server",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "restart_server",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "new_canvas",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "get_image_bitmap",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "get_image_metadata",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "get_gimp_info",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "get_state_snapshot",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "get_context_state",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "call_api",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "open_image",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "save_xcf",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "export_image",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "batch_export",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "auto_levels",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "adjust_curves",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "adjust_brightness_contrast",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "adjust_hue_saturation",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "adjust_color_balance",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "sharpen",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "blur",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "denoise",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "desaturate",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "invert_colors",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "scale_image",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "scale_to_fit",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "crop_to_selection",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "crop_to_rect",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "rotate_image",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "flip_image",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "resize_canvas",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "select_rectangle",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "select_ellipse",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "select_by_color",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "select_all",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "select_none",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "invert_selection",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "modify_selection",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "create_layer",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "duplicate_layer",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "delete_layer",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "rename_layer",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "set_layer_properties",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "reorder_layer",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "flatten_image",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "merge_visible_layers",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "list_layers",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "fill_layer",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "fill_selection",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "set_colors",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "draw_line",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "draw_rectangle",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "draw_ellipse",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "fill_rectangle",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "fill_ellipse",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "gradient_fill",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "add_text",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "edit_text",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "list_fonts",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "apply_drop_shadow",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "apply_gaussian_blur",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "apply_pixelate",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "apply_emboss",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "apply_vignette",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "apply_noise",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "export_icon_sizes",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "export_web_optimized",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "warp_region",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "batch_resize",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "export_sprite_sheet",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "export_social_media_kit",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "list_images",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "set_active_image",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "undo",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "redo",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "convert_color_mode",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "close_image",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "get_selection_bounds",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "get_pixel_color",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "get_histogram",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "compare_shopping_list",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "torob_suggest",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "product_guide",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "price_history",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "shop_profile",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "find_shops",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "search_by_image",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "torob_trends",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browse_categories",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "list_locations",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "special_offers",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browser_close",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browser_resize",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browser_console_messages",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browser_handle_dialog",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browser_evaluate",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browser_file_upload",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browser_drop",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browser_find",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browser_fill_form",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browser_press_key",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browser_type",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browser_navigate",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browser_navigate_back",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browser_network_requests",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browser_network_request",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browser_run_code_unsafe",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browser_take_screenshot",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browser_snapshot",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browser_click",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browser_drag",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browser_hover",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browser_select_option",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browser_tabs",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browser_wait_for",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "health_check",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "extract_audio_from_video",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "convert_audio_properties",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "convert_audio_format",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "set_audio_bitrate",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "set_audio_sample_rate",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "set_audio_channels",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "trim_video",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "convert_video_properties",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "change_aspect_ratio",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "convert_video_format",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "set_video_resolution",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "set_video_codec",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "set_video_bitrate",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "set_video_frame_rate",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "set_video_audio_track_codec",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "set_video_audio_track_bitrate",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "set_video_audio_track_sample_rate",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "set_video_audio_track_channels",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "change_video_speed",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "add_subtitles",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "add_text_overlay",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "add_image_overlay",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "concatenate_videos",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "remove_silence",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "add_b_roll",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "add_basic_transitions",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "media_import",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "project_inspect",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "render_frame",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "sequence_inspect",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "ui_click",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "ui_control",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "ui_drag",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "ui_elements",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "ui_key",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "ui_type",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "control_call",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "doc_close",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "doc_export",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "doc_export_data_sets",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "doc_export_layers",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "doc_import_data_sets",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "doc_new",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "doc_open",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "doc_place",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "doc_render_preview",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "doc_replace_smart_object",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "doc_save",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "doc_select",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "jobs_cancel",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "jobs_list",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "session_list",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "ui_menu_invoke",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "ui_pointer",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "ui_set",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "digikala_suggest",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "search_digikala",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browse_category",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "product_reviews",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "product_questions",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "incredible_offers",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "best_selling",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "product_price_chart",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "product_url",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "product_variants",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "browse_tag",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "brand_lookup",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "product_sellers",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "search_filters",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "click",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "close_page",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "drag",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "emulate",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "evaluate_script",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "fill",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "fill_form",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "get_console_message",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "get_css_styles",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "get_network_request",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "handle_dialog",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "hover",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "lighthouse_audit",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "list_console_messages",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "list_network_requests",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "list_pages",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "navigate_page",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "new_page",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "performance_analyze_insight",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "performance_start_trace",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "performance_stop_trace",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "press_key",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "resize_page",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "screencast_start",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "screencast_stop",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "select_page",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "set_logpoints",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "take_heapsnapshot",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "take_screenshot",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "take_snapshot",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "type_text",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "upload_file",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "wait_for",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "list_markets",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "get_trend_snapshot",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "list_categories",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "get_product",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "list_offers",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "autocomplete",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "get_product_variants",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "get_product_variant_types",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "logout_account",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      },
+      {
+        "name": "exec",
+        "transport": "COS plugin/tool surface",
+        "enabled": "observed in connected tool catalog"
+      }
+    ]
+  }
+}
