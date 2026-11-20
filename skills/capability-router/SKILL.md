@@ -14,7 +14,9 @@ You are the discovery and routing layer for the user's local agent ecosystem. Yo
    `python3 ~/Development/Tools/agent-capability-manager/scripts/acm.py refresh`
    then:
    `python3 ~/Development/Tools/agent-capability-manager/scripts/acm.py search "<2-6 task concepts>" --agent <codex|cos|antigravity>`
-   Use the current agent name. If the command is unavailable, inspect `~/Development/Tools/agent-capability-manager/registry/skills.json` and search it with available shell tools.
+   Use the current agent name. Search tools separately when needed:
+   `python3 ~/Development/Tools/agent-capability-manager/scripts/acm.py search-tools "<tool concepts>" --agent <codex|cos|antigravity>`
+   If the command is unavailable, inspect the JSON registry files and search them with available shell tools.
 3. **Read selected Skill instructions.** Open the full SKILL.md for the best 1-3 matches. Follow their prerequisites, ordering, approval gates, and output requirements. A description match is not permission to execute.
 4. **Check tool availability independently.** Consult `registry/mcp_servers.json` for configured MCP servers and `registry/cos-tool-surface.json` for the observed COS tool catalog. A registry entry is evidence of discovery/configuration, not proof that the tool is currently healthy or callable. Verify live access before relying on it.
 5. **Select minimally.** Prefer the smallest set of capabilities that fully covers the task. Avoid loading unrelated Skills or invoking redundant tools. Prefer a native purpose-built MCP/API over browser automation when it fits.

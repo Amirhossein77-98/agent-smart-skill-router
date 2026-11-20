@@ -61,7 +61,7 @@ def mcp_inventory():
     # COS uses its own plugin/tool surface; its local config has no MCP server list.
     cosfile=REG/"cos-tool-surface.json"
     if cosfile.exists():
-        try: out["cos"]=[{"name":x["name"],"transport":"COS plugin/tool surface","enabled":"observed in connected tool catalog"} for x in json.loads(cosfile.read_text())]
+        try: out["cos"]=[{"name":x["name"],"description":x.get("description",""),"transport":"COS plugin/tool surface","enabled":"observed in connected tool catalog"} for x in json.loads(cosfile.read_text())]
         except Exception: pass
     return out
 def write_json(name, data):
