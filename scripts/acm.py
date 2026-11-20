@@ -77,7 +77,7 @@ def refresh():
         agents[agent]={"skill_roots":[str(x) for x in roots],"skill_count":sum(1 for s in skills if agent in s["agents"])}
     write_json("agents.json",{"generated_at":now,"agents":agents})
     print(f"Refreshed: {len(skills)} unique skills; MCP/tool entries: "+", ".join(f"{k}={len(v)}" for k,v in mcps.items() if isinstance(v,list)))
-def tokenize(s): return set(re.findall(r"[a-z0-9][a-z0-9_-]{1,}",s.lower()))
+def tokenize(s): return set(re.findall(r"[a-z0-9]{2,}",s.lower()))
 def search(query, agent=None, limit=20):
     q=tokenize(query)
     if not q: print("Enter a search phrase.",file=sys.stderr); return 2
