@@ -1,0 +1,83 @@
+{
+  "observed_at": "2026-11-27T13:59:09.675366+00:00",
+  "cos": {
+    "source": "COS Plugins panel and in-chat audit",
+    "blocked": {
+      "lightpanda": {
+        "goto": "connector tool or schema limit",
+        "search": "connector tool or schema limit",
+        "markdown": "connector tool or schema limit",
+        "html": "connector tool or schema limit",
+        "screenshot": "connector tool or schema limit",
+        "links": "connector tool or schema limit",
+        "evaluate": "connector tool or schema limit",
+        "extract": "connector tool or schema limit",
+        "tree": "connector tool or schema limit",
+        "nodeDetails": "connector tool or schema limit",
+        "interactiveElements": "connector tool or schema limit",
+        "structuredData": "connector tool or schema limit",
+        "detectForms": "connector tool or schema limit",
+        "click": "duplicate tool name",
+        "fill": "duplicate tool name",
+        "scroll": "connector tool or schema limit",
+        "waitForSelector": "connector tool or schema limit",
+        "waitForScript": "connector tool or schema limit",
+        "waitForState": "connector tool or schema limit",
+        "hover": "duplicate tool name",
+        "press": "connector tool or schema limit",
+        "selectOption": "connector tool or schema limit",
+        "setChecked": "connector tool or schema limit",
+        "findElement": "connector tool or schema limit",
+        "consoleLogs": "connector tool or schema limit",
+        "getUrl": "connector tool or schema limit",
+        "getCookies": "connector tool or schema limit",
+        "getEnv": "connector tool or schema limit",
+        "popups": "connector tool or schema limit",
+        "download": "connector tool or schema limit",
+        "pageTools": "connector tool or schema limit",
+        "callPageTool": "connector tool or schema limit",
+        "classify": "connector tool or schema limit",
+        "acceptCookies": "connector tool or schema limit",
+        "login": "connector tool or schema limit",
+        "save": "connector tool or schema limit",
+        "run": "connector tool or schema limit",
+        "session_new": "connector tool or schema limit",
+        "session_list": "duplicate tool name",
+        "session_close": "connector tool or schema limit"
+      }
+    },
+    "catalog_fingerprint": "1ddaefa7e8c8050860b9798bd392e71c765668248f195c40c8c29e6ff96ebfb3"
+  },
+  "antigravity": {
+    "desktop": {
+      "source": "Antigravity desktop chat",
+      "session_listed_servers": [
+        "agent-desktop",
+        "data-agent-kit-plugin_disabled_dak-alloydb",
+        "data-agent-kit-plugin_disabled_dak-bigquery",
+        "data-agent-kit-plugin_disabled_dak-bigtable",
+        "data-agent-kit-plugin_disabled_dak-bigtable-data",
+        "data-agent-kit-plugin_disabled_dak-cloudsql",
+        "data-agent-kit-plugin_disabled_dak-data-agent-kit",
+        "data-agent-kit-plugin_disabled_dak-firestore",
+        "data-agent-kit-plugin_disabled_dak-gcs",
+        "data-agent-kit-plugin_disabled_dak-kc",
+        "data-agent-kit-plugin_disabled_dak-notebook",
+        "data-agent-kit-plugin_disabled_dak-spanner",
+        "data-agent-kit-plugin_disabled_dak-spark",
+        "gemini-api_gemini-api-docs",
+        "github-mcp-server",
+        "structural-biology_structure_viewer_mcp"
+      ],
+      "session_unseen_servers": [
+        "lightpanda",
+        "context-mode",
+        "gitnexus"
+      ]
+    },
+    "ide": {
+      "source": "Local launch-target check",
+      "runtime": "installation not found"
+    }
+  }
+}

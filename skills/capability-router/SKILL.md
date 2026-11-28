@@ -1,43 +1,17 @@
 ---
 name: capability-router
-description: Mandatory first step for any non-trivial task before planning or execution. Route requests to the correct installed specialist Skill and MCP/plugin tools. Use whenever the task involves research, coding, debugging, files, browser, media, design, automation, documents, APIs, or external services. Discover existing capabilities first; never install tools as part of routing.
+description: Route non-trivial tasks to the smallest set of relevant installed skills and tools in Codex, Chat on Steroids, or Antigravity. Use before planning execution when routing is required by the workspace.
 ---
 
 # Capability Router
 
-You are the discovery and routing layer for the user's local agent ecosystem. Your job is to find the smallest reliable set of already-installed capabilities for the current task, then hand off to the appropriate specialist workflow.
-
-## Mandatory routing procedure
-
-1. **Parse intent.** Identify the desired outcome, artifact, domain, constraints, and whether the task requires reading, writing, external access, or destructive actions.
-2. **Discover locally.** Run:
-   `python3 ~/Development/Tools/agent-capability-manager/scripts/acm.py refresh`
-   then:
-   `python3 ~/Development/Tools/agent-capability-manager/scripts/acm.py search "<2-6 task concepts>" --agent <codex|cos|antigravity>`
-   Use the current agent name. Search tools separately when needed:
-   `python3 ~/Development/Tools/agent-capability-manager/scripts/acm.py search-tools "<tool concepts>" --agent <codex|cos|antigravity>`
-   If the command is unavailable, inspect the JSON registry files and search them with available shell tools.
-3. **Read selected Skill instructions.** Open the full SKILL.md for the best 1-3 matches. Follow their prerequisites, ordering, approval gates, and output requirements. A description match is not permission to execute.
-4. **Check tool availability independently.** Consult `registry/mcp_servers.json` for configured MCP servers and `registry/cos-tool-surface.json` for the observed COS tool catalog. A registry entry is evidence of discovery/configuration, not proof that the tool is currently healthy or callable. Verify live access before relying on it.
-5. **Select minimally.** Prefer the smallest set of capabilities that fully covers the task. Avoid loading unrelated Skills or invoking redundant tools. Prefer a native purpose-built MCP/API over browser automation when it fits.
-6. **Resolve conflicts.** If Skills disagree, prioritize explicit user constraints, then safety/approval rules, then task-specific instructions, then general workflow guidance. Do not silently combine incompatible procedures.
-7. **Execute and verify.** Follow the selected Skill. Validate the actual output using evidence appropriate to the task; do not claim success based only on tool invocation.
-8. **Report succinctly.** State which Skills/tools were used when materially useful, what was verified, and any unavailable capability.
-
-## Safety and reliability
-
-- Never install, update, enable, disable, or reconfigure an MCP/Skill merely because it appears in the registry.
-- Never expose secrets, tokens, environment variables, credential values, or full MCP argument arrays in logs or reports.
-- Do not assume cross-agent availability. The same Skill name can be present in one agent and absent in another; MCP configuration is agent-specific.
-- Treat symlinks as locations, not separate Skills. Prefer canonical targets and deduplicate by Skill name and resolved path.
-- For irreversible, financial, account, publishing, messaging, deletion, or production actions, follow the selected Skill's approval requirements and obtain explicit user authorization where required.
-- If no useful match is found, proceed with general capabilities rather than inventing an installed Skill.
-- Refresh the registry before important routing decisions; registry snapshots can become stale.
-
-## Progressive disclosure
-
-Load only:
-- registry metadata during discovery;
-- the full SKILL.md for the top 1-3 relevant matches;
-- supporting reference files only when the chosen Skill explicitly requires them;
-- MCP tool schemas only when the selected operation is ready to execute.
+1. Identify the intended outcome, artifact, named product, and operation. For a compound request, search each distinct operation with a short phrase. Use the current host as `<agent>` (`codex`, `cos`, or `antigravity`).
+2. From the task workspace, refresh and search the local inventory. Use the same registry directory for refresh and search. If the registry is read-only, add `--live` to the search commands to scan current local metadata without writing a snapshot.
+   ```sh
+   python3 ~/Development/Tools/agent-capability-manager/scripts/acm.py refresh
+   python3 ~/Development/Tools/agent-capability-manager/scripts/acm.py search "<product and task terms>" --agent <agent> --limit 5
+   python3 ~/Development/Tools/agent-capability-manager/scripts/acm.py search-tools "<service or operation>" --agent <agent> --limit 5
+   ```
+3. Cross-check the shortlist against the host's current skill and tool catalogs. A workspace or cached skill can appear on disk even when the host has not loaded it. Prefer an explicit user choice or the narrowest skill covering the actual deliverable. Inspect the returned `SKILL.md` path for the best match and add another skill only if it covers a separate requirement. Search by the exact product or skill name if the first pass is ambiguous.
+4. Verify the exact operation against the current session's tool list or discovery interface. In Codex, search the callable tool catalog by service and action. In COS, check the connected tool catalog and the Plugins panel. The local plugin inventory reflects the app's reported status and disabled-tool settings. COS can expose multiple plugins under one namespace. Match the operation's connector, description, and schema. A ready plugin can have tools blocked by duplicate names or publication limits. Search with `--include-disabled` for recorded blockers. Registry session observations describe a previous test and can age as the connector or session changes. If COS rejects automatic selection because the skill changed after routing, explicitly invoke `/capability-router` to load the current revision. In Antigravity, use `search-tools --profile cli`, `--profile desktop`, or `--profile ide` when the host is known. Read the session's MCP server metadata as well as its direct function declarations. A lazy tool may be available through `call_mcp_tool`. Configured servers, cached definitions, and historical snapshots require a current session check. For an operation that depends on connectivity, use a safe metadata or read-only check when available. Read the selected operation's schema before relying on it. You can rank a session-provided JSON array containing tool names and descriptions with `search-tools --agent <agent> --catalog <file>`.
+5. Use the smallest set of verified capabilities. Prefer a purpose-built tool that can finish the operation. If the tool is unavailable, choose an authorized fallback and continue. Local discovery never changes agent settings or grants permission for an external action. Keep credentials and raw MCP configuration out of search results and reports.
